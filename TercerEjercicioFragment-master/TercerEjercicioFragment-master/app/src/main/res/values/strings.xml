@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TercerEjercicioFragment</string>
+    <string name="activity">ACTIVITY</string>
+    <string name="activity_data_vac_o">ACTIVITY DATA: (vacío)</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="fragment_a">FRAGMENT A</string>
+    <string name="escribe_texto">Escribe texto</string>
+    <string name="sin_datos">(sin datos)</string>
+    <string name="enviar_a_fragment_b">Enviar a Fragment B</string>
+    <string name="enviar_al_activity">Enviar al Activity</string>
+    <string name="fragment_b">FRAGMENT B</string>
+    <string name="enviar_a_fragment_a">Enviar a Fragment A</string>
+    <string name="activity_data">ACTIVITY DATA:</string>
+
+</resources>
