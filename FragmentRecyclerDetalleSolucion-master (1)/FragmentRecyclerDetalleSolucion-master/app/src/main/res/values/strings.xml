@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FragmentRecyclerDetalle</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="lista">LISTA</string>
+    <string name="detalle">DETALLE</string>
+    <string name="volver_a_lista">Volver a lista</string>
+</resources>
